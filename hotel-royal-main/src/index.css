@@ -1,0 +1,147 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Hotel Premium Design System - All colors MUST be HSL */
+
+@layer base {
+  :root {
+    /* Premium Hotel Color Palette */
+    --background: 35 20% 97%;
+    --foreground: 35 10% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 35 10% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 35 10% 15%;
+
+    /* Hotel Gold Primary */
+    --primary: 43 96% 56%;
+    --primary-foreground: 35 10% 15%;
+
+    /* Warm Neutral Secondary */
+    --secondary: 35 15% 90%;
+    --secondary-foreground: 35 10% 20%;
+
+    --muted: 35 12% 92%;
+    --muted-foreground: 35 8% 45%;
+
+    /* Hotel Accent Gold */
+    --accent: 43 74% 66%;
+    --accent-foreground: 35 10% 15%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 35 20% 88%;
+    --input: 35 20% 88%;
+    --ring: 43 96% 56%;
+
+    --radius: 1rem;
+
+    /* Hotel Premium Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(43 96% 56%), hsl(43 74% 66%));
+    --gradient-hero: linear-gradient(135deg, hsl(35 10% 15% / 0.8), hsl(43 96% 56% / 0.1));
+    --gradient-glass: linear-gradient(135deg, hsl(0 0% 100% / 0.1), hsl(0 0% 100% / 0.05));
+    
+    /* Shadows */
+    --shadow-glass: 0 8px 32px hsl(0 0% 0% / 0.1);
+    --shadow-elegant: 0 10px 30px hsl(43 96% 56% / 0.2);
+    
+    /* Hotel Premium Typography */
+    --font-display: "Playfair Display", serif;
+    --font-body: "Inter", sans-serif;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark Theme for Hotel */
+    --background: 35 15% 8%;
+    --foreground: 35 20% 92%;
+
+    --card: 35 12% 12%;
+    --card-foreground: 35 20% 92%;
+
+    --popover: 35 12% 12%;
+    --popover-foreground: 35 20% 92%;
+
+    --primary: 43 96% 56%;
+    --primary-foreground: 35 10% 15%;
+
+    --secondary: 35 10% 18%;
+    --secondary-foreground: 35 20% 85%;
+
+    --muted: 35 8% 20%;
+    --muted-foreground: 35 15% 60%;
+
+    --accent: 43 74% 66%;
+    --accent-foreground: 35 10% 15%;
+
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 35 10% 18%;
+    --input: 35 10% 18%;
+    --ring: 43 96% 56%;
+
+    /* Dark Theme Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(35 15% 8% / 0.9), hsl(43 96% 56% / 0.05));
+    --gradient-glass: linear-gradient(135deg, hsl(0 0% 100% / 0.05), hsl(0 0% 100% / 0.02));
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-gradient-to-br from-white/10 to-white/5 backdrop-blur-lg border border-white/20 rounded-2xl shadow-lg;
+  }
+  
+  .hero-gradient {
+    background: var(--gradient-hero);
+  }
+  
+  .btn-primary {
+    @apply bg-gradient-to-r from-primary to-accent text-primary-foreground rounded-xl px-6 py-3 font-semibold transition-all duration-300 hover:shadow-lg hover:scale-105;
+  }
+  
+  .text-gradient {
+    @apply bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent;
+  }
+}
